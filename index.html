@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header>
+        <h2>Formulario</h2>
+    </header>
+    <main>
+        <!-- Form: e o container principal do formulario. ele guarda todos os campos do formulario-->
+         <!-- action: esse atributo define o destino dos dados do formulario que serao enviados-->
+
+        <form action="">
+            <!-- fieldset e uma agrupamento para agrupar informações no mesmo contesto-->
+            <fieldset>
+                <legend>dados pessoais</legend>
+
+
+
+
+            <!-- label -->
+             <div>
+             <label for="nome">nome:</label>
+             <!-- input-->
+              <input type="text" name="nome" id="nome">
+              </div>
+
+             <div>
+              <label for="email">E-mail</label>
+
+              <input type="email" name="email" id="email" placeholder="walney1993@lebron.com">
+              </div>
+              <!-- placeholder e para deixar informações dos dados ja digitados -->
+
+              <div>
+                <label for="password">Senha</label>
+
+                <input type="password" name="password" id="password">
+              </div>
+
+              <div>
+                <label for="data">data de nascimento</label>
+
+                <input type="date" name="data" id="data">
+              </div>
+
+              <div>
+                <label for="NomedaMae">Nome da Mãe</label>
+
+                <input type="text" name="NomedaMae" id="NomedaMae">
+
+
+              </div>
+              <div>
+                <label for="estado">estado de nascimento</label>
+                <select name="estado" id="estado">
+                    <option value="são paulo">SP</option>
+                    <option value="rio de janeiro">RJ</option>
+                    <option value="bahia">BH</option>
+                </select>
+                <label for="tamamho">tamanho de roupa</label>
+                <select name="tamanho" id="tamamho">
+                    <option value="P">P</option>
+                    <option value="M">M</option>
+                    <option value="G">G</option>
+                    <option value="GG">GG</option>
+                    <option value="G3">G3</option>
+                </select>
+
+              </div>
+              </fieldset>
+        <fieldset>
+
+          <legend>Peça Seu Açai</legend>
+          <!-- o input do tipo checkbox e para selecionar varios elementos -->
+           <div>
+
+            <input type="checkbox" name="novidades" id="novidades">
+          <label for="novidades">creme de avelã</label>
+
+           </div>
+           <div>
+
+            <input type="checkbox" name="bombom" id="bombom">
+          <label for="bombom">creme de beijinho</label>
+
+           </div>
+
+           <div>
+
+            <input type="checkbox" name="doce" id="doce">
+          <label for="doce">doce de leite</label>
+
+           </div>
+           
+
+        </fieldset>
+        <fieldset>
+          <legend>selecione o sabor do Açai</legend>
+          <!--O input do tipo radio, precisam trabalhar em grupo. E o grupo é definido através do atributo "name" , todos os "name" precisam ser o mesmo.-->
+
+          <input type="radio" name="acai" id="banana">
+          <label for="banana">banana</label>
+
+          <input type="radio" name="acai" id="morango">
+          <label for="morango">morango</label>
+
+          <input type="radio" name="acai" id="chocolate">
+          <label for="chocolate">chocolate</label>
+
+          <input type="radio" name="acai" id="doce de leite">
+          <label for="doce de leite">doce de leite</label>
+        </fieldset>
+
+
+        </form>
+
+
+
+
+
+
+    </main>
+    
+</body>
+</html>
